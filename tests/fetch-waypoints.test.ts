@@ -43,6 +43,15 @@ describe('normalize', () => {
     expect(labels[0]).toEqual({ id: 2, name: '七天神像', icon: expect.stringContaining('https://') })
   })
 
+  it.each([[9, 'sea-of-bygone-eras'], [14, 'temple-of-space'], [15, 'frostmoon']])('area_id %i は %s にする', (areaId, region) => {
+    const raw = load()
+    raw[2]!.points.point_list[0]!.area_id = areaId
+    const warn = vi.fn()
+
+    expect(normalize(raw, warn).waypoints.map(w => w.region)).toContain(region)
+    expect(warn).not.toHaveBeenCalled()
+  })
+
   it('未知の area_id は警告して除外する', () => {
     const raw = load()
     raw[2]!.points.point_list[0]!.area_id = 999

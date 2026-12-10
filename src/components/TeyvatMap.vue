@@ -56,9 +56,12 @@
       return
     }
 
-    showMap(waypoint.mapId)
     const info = maps[waypoint.mapId]!
     const pos = toLatLng(info, waypoint.x, waypoint.y)
+    // showMap より先に、アニメーションなしで移動する。今のズームが新しいマップの minZoom より小さいまま
+    // showMap すると Leaflet が setZoom を予約し、あとから元の中心に戻される
+    map.setView(pos, FOCUS_ZOOM, { animate: false })
+    showMap(waypoint.mapId)
 
     const floor = waypoint.floorId === null ? undefined : info.floors[waypoint.floorId]
     if (floor) {
@@ -80,8 +83,6 @@
     }
     // circleMarker の radius は画面上の px なので、ズームしてもアイコンを囲む大きさのまま
     L.circleMarker(pos, { radius: ICON_SIZE / 2 + 6, color: 'red', weight: 4, fill: false, interactive: false }).addTo(selection)
-
-    map.setView(pos, FOCUS_ZOOM)
   }
 
   onMounted(() => {

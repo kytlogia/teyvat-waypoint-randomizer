@@ -37,6 +37,17 @@ describe('useSettings', () => {
     expect(useSettings().value.regions.size).toBe(0)
   })
 
+  it('地域が増える前の保存値は選択を保ち、新しい地域も追加で選べる', async () => {
+    localStorage.setItem(STORAGE_KEY, '{"regions":["liyue","sacred-mountain"],"includeLayers":false}')
+
+    const settings = useSettings()
+    expect(settings.value).toEqual({ regions: new Set(['liyue', 'sacred-mountain']), includeLayers: false })
+    settings.value.regions.add('frostmoon')
+    await nextTick()
+
+    expect(useSettings().value.regions).toEqual(new Set(['liyue', 'sacred-mountain', 'frostmoon']))
+  })
+
   it.each([
     'not json',
     'null',

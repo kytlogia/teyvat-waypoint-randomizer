@@ -95,7 +95,7 @@ describe('TeyvatMap', () => {
     expect(L.icon).toHaveBeenCalledWith(expect.objectContaining({ iconUrl: labels.get(3)!.icon }))
     expect(circle!.args[0]).toEqual(pos)
     expect(circle!.args[1]).toMatchObject({ color: 'red', fill: false })
-    expect(fake.map.setView).toHaveBeenLastCalledWith(pos, 0)
+    expect(fake.map.setView).toHaveBeenLastCalledWith(pos, 0, { animate: false })
     expect(selected('overlay')).toHaveLength(0)
   })
 
@@ -148,7 +148,26 @@ describe('TeyvatMap', () => {
     expect(L.tileLayer.mock.calls[1]![1]).toMatchObject({ bounds: [[0, 0], [4096, 4096]] })
     const layer = tiles()[0] as unknown as { getTileUrl: (c: { x: number, y: number, z: number }) => string }
     expect(layer.getTileUrl({ x: 1, y: 2, z: -3 })).toBe(`https://act-webstatic.hoyoverse.com/map_manage/map/7/${maps[7]!.version}/1_2_N3.webp`)
-    expect(fake.map.setView).toHaveBeenLastCalledWith(toLatLng(maps[7]!, 10, 20), 0)
+    expect(fake.map.setView).toHaveBeenLastCalledWith(toLatLng(maps[7]!, 10, 20), 0, { animate: false })
+  })
+
+  it.each([[34, -4], [37, -2], [40, -3]])('map %i は minZoom %i より先の縮尺のタイルを要求しない', (mapId, minZoom) => {
+    mount(TeyvatMap, { props: { waypoint: { ...ground, mapId } } })
+
+    expect(L.tileLayer.mock.lastCall![1]).toMatchObject({ minZoom, minNativeZoom: minZoom, maxNativeZoom: -1 })
+    expect(fake.map.setMinZoom).toHaveBeenLastCalledWith(minZoom)
+  })
+
+  // 逆順だと、ズームが minZoom より小さいときに Leaflet が元の中心へ戻してしまう
+  it('別のマップに切り替えるときは、移動してから minZoom を変える', async () => {
+    const wrapper = mount(TeyvatMap, { props: { waypoint: null } })
+    vi.clearAllMocks()
+
+    await wrapper.setProps({ waypoint: { ...ground, mapId: 37 } })
+
+    const moved = fake.map.setView.mock.invocationCallOrder[0]!
+    expect(moved).toBeLessThan(L.tileLayer.mock.invocationCallOrder[0]!)
+    expect(moved).toBeLessThan(fake.map.setMinZoom.mock.invocationCallOrder[0]!)
   })
 
   it('アンマウントで地図を破棄する', () => {
