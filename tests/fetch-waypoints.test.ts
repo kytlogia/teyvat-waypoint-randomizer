@@ -24,6 +24,7 @@ describe('normalize', () => {
       name: '古の聖山',
       version: 'bb19ccbed47e8d9dca730050219d0b90',
       origin: [2200, 1823],
+      totalSize: [4096, 4096],
       minZoom: -4,
       maxZoom: 0,
       floors: {

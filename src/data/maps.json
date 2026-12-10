@@ -6,6 +6,10 @@
       24207,
       16411
     ],
+    "totalSize": [
+      36864,
+      32768
+    ],
     "minZoom": -4,
     "maxZoom": 0,
     "floors": {
@@ -3148,6 +3152,10 @@
       1849,
       1779
     ],
+    "totalSize": [
+      4096,
+      4096
+    ],
     "minZoom": -4,
     "maxZoom": 0,
     "floors": {}
@@ -3159,6 +3167,10 @@
       2016,
       1956
     ],
+    "totalSize": [
+      4096,
+      4096
+    ],
     "minZoom": -4,
     "maxZoom": 0,
     "floors": {}
@@ -3169,6 +3181,10 @@
     "origin": [
       2200,
       1823
+    ],
+    "totalSize": [
+      4096,
+      4096
     ],
     "minZoom": -4,
     "maxZoom": 0,

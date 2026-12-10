@@ -32,6 +32,8 @@ export interface MapInfo {
   name: string
   version: string
   origin: [number, number]
+  /** タイル全体の画素数 [幅, 高さ]。タイルレイヤーの bounds に使う */
+  totalSize: [number, number]
   minZoom: number
   maxZoom: number
   floors: Record<number, Floor>
