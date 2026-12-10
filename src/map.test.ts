@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { maps } from './data'
-import { tileBounds, tileUrl, toLatLng } from './map'
+import { officialMapUrl, tileBounds, tileUrl, toLatLng } from './map'
 
 const teyvat = maps[2]!
 
@@ -25,4 +25,9 @@ describe('tileUrl', () => {
   it('zoom を N の番号にする', () => {
     expect(tileUrl(2, teyvat, 3, 5, -2)).toBe(`https://act-webstatic.hoyoverse.com/map_manage/map/2/${teyvat.version}/3_5_N2.webp`)
   })
+})
+
+it('公式マップの URL は center を y,x の順にする', () => {
+  expect(officialMapUrl({ kind: 'map', id: 1, labelId: 3, region: 'mondstadt', mapId: 2, x: 373.5, y: -145.5, floorId: null }))
+    .toBe('https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=ja-jp#/map/2?shown_types=3&center=-145.5,373.5&zoom=-1.00')
 })

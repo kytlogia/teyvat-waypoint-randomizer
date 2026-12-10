@@ -17,9 +17,17 @@
       column
       :model-value="[...model.regions]"
       multiple
+      role="group"
       @update:model-value="setRegions"
     >
-      <v-chip v-for="region in REGIONS" :key="region.id" filter :value="region.id">
+      <v-chip
+        v-for="region in REGIONS"
+        :key="region.id"
+        :aria-checked="model.regions.has(region.id)"
+        filter
+        role="checkbox"
+        :value="region.id"
+      >
         {{ region.name }}
       </v-chip>
     </v-chip-group>
@@ -30,7 +38,7 @@
       </v-btn>
 
       <v-btn data-test="clear" size="small" variant="tonal" @click="setRegions([])">
-        解除
+        すべて解除
       </v-btn>
     </div>
 
