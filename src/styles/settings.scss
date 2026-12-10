@@ -1,0 +1,5 @@
+// Vuetify の SASS 変数はここで上書きする
+// https://vuetifyjs.com/features/sass-variables/
+@use 'vuetify/settings' with (
+  $body-font-family: ('Roboto', 'Hiragino Sans', 'Noto Sans JP', sans-serif),
+);
