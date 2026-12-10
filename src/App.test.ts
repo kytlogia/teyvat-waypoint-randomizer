@@ -1,6 +1,6 @@
 import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
 import { afterEach, beforeEach, expect, test, vi } from 'vitest'
-import { allWaypoints } from '@/data'
+import { allWaypoints, maps } from '@/data'
 import { REGIONS } from '@/regions'
 import App from './App.vue'
 import TeyvatMap from './components/TeyvatMap.vue'
@@ -49,6 +49,37 @@ test('設定を変えて抽選すると、条件に合う地点だけが出る',
   expect(link.attributes('href')).toContain('#/map/2?shown_types=')
   expect(link.attributes('target')).toBe('_blank')
   expect(link.attributes('rel')).toBe('noopener')
+})
+
+test('別マップの階層でない地点は、階層の行を出さない', async () => {
+  const app = mountApp()
+  await selectOnly(app, '淵下宮')
+
+  await drawButton(app).trigger('click')
+
+  expect(drawn(app)).toMatchObject({ region: 'enkanomiya', floorId: null })
+  expect(card(app).text()).toContain('地域: 淵下宮')
+  expect(card(app).text()).not.toContain('階層:')
+})
+
+test('別マップの階層の地点は、階層名を出す', async () => {
+  const candidates = allWaypoints.filter(w => w.region === 'frostmoon')
+  const index = candidates.findIndex(w => w.kind !== 'special' && w.floorId !== null)
+  const target = candidates[index]
+  if (target?.kind !== 'map') {
+    throw new Error('霜月に階層の地点が無い')
+  }
+  const app = mountApp()
+  await selectOnly(app, '霜月')
+  // pick() は乱数を件数で割った余りを添字にする
+  vi.spyOn(crypto, 'getRandomValues').mockImplementation(buf => {
+    (buf as Uint32Array)[0] = index
+    return buf
+  })
+
+  await drawButton(app).trigger('click')
+
+  expect(card(app).text()).toContain(`階層: ${maps[target.mapId]!.floors[target.floorId!]!.name}`)
 })
 
 test('同じ地点が続けて選ばれても、地図に新しい値が渡る', async () => {
