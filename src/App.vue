@@ -40,7 +40,10 @@
     return {
       name: labels.get(w.labelId)!.name,
       region,
-      floor: w.floorId === null ? '地上' : maps[w.mapId]!.floors[w.floorId]!.name,
+      // 別マップは地下のこともあるので、「地上」はテイワット（map_id 2）だけに出す
+      floor: w.floorId === null
+        ? (w.mapId === 2 ? '地上' : null)
+        : maps[w.mapId]!.floors[w.floorId]!.name,
       url: officialMapUrl(w),
     }
   })
