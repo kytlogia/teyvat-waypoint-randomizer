@@ -1,0 +1,38 @@
+<!doctype html>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html,body,#map{margin:0;height:100%;background:#000}#ui{position:absolute;z-index:1000;top:8px;left:50px;background:#fff;padding:6px;font:14px sans-serif}</style>
+<div id="ui"><button id="go">抽選</button> <label><input type="checkbox" id="fl" checked>階層のみ</label> <span id="out"></span></div>
+<div id="map"></div>
+<script>
+// spike: map 2 (テイワット) の定数は v3/map/info の detail_v2 から
+const VER = 'bd70cde160dbd523926208d9fa8961a1', OX = 24207, OY = 16411, W = 36864, H = 32768;
+const crs = L.extend({}, L.CRS.Simple, { transformation: new L.Transformation(1, 0, 1, 0) });
+const toLL = (x, y) => L.latLng(y + OY, x + OX);
+const map = L.map('map', { crs, minZoom: -4, maxZoom: 1, zoomSnap: 0.5 });
+L.TileLayer.Hoyo = L.TileLayer.extend({
+  getTileUrl: c => `https://act-webstatic.hoyoverse.com/map_manage/map/2/${VER}/${c.x}_${c.y}_N${-c.z}.webp`,
+});
+new L.TileLayer.Hoyo('', { minZoom: -4, maxZoom: 1, minNativeZoom: -4, maxNativeZoom: -1,
+  bounds: [[0, 0], [H, W]], noWrap: true }).addTo(map);
+map.setView(toLL(-672, -978), -1);
+const fetchData = fetch('proto-data.json').then(r => r.json());
+let layer = L.layerGroup().addTo(map);
+fetchData.then(d => {
+  for (const p of d.pts) L.circleMarker(toLL(p.x, p.y), { radius: 3, color: p.f ? '#0ff' : '#ff0', weight: 1 }).addTo(map);
+  document.getElementById('go').onclick = () => {
+    const c = document.getElementById('fl').checked ? d.pts.filter(p => p.f) : d.pts;
+    const p = c[Math.floor(Math.random() * c.length)];
+    layer.clearLayers();
+    if (p.f) {
+      const o = d.floors[p.f].o;
+      L.imageOverlay(o.url, [toLL(o.l_x, o.l_y), toLL(o.r_x, o.r_y)]).addTo(layer);
+    }
+    L.circleMarker(toLL(p.x, p.y), { radius: 22, color: 'red', weight: 4, fill: false }).addTo(layer);
+    map.setView(toLL(p.x, p.y), 0);
+    document.getElementById('out').textContent =
+      `id=${p.id} label=${p.l} area=${p.a} floor=${p.f ? d.floors[p.f].name : '-'}  公式: #/map/2?shown_types=${p.l}&center=${p.y.toFixed(2)},${p.x.toFixed(2)}&zoom=0.00`;
+  };
+});
+</script>
