@@ -50,6 +50,8 @@ export default defineConfig({
   test: {
     environment: 'happy-dom',
     setupFiles: ['src/test/setup.ts'],
+    // キャッシュから読むと vite-plugin-vuetify の仮想モジュールを解決できず、2回目以降が失敗する
+    fsModuleCache: false,
     // Vuetify は .css を import するので、Node ではなく Vite に処理させる
     server: {
       deps: {
