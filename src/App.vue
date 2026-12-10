@@ -1,6 +1,6 @@
 <script setup lang="ts">
   import type { Waypoint } from '@/types'
-  import { computed, shallowRef } from 'vue'
+  import { computed, nextTick, shallowRef, useTemplateRef } from 'vue'
   import SettingsPanel from '@/components/SettingsPanel.vue'
   import TeyvatMap from '@/components/TeyvatMap.vue'
   import { useSettings } from '@/composables/useSettings'
@@ -13,10 +13,19 @@
   const candidates = computed(() => filterWaypoints(allWaypoints, settings.value))
   const result = shallowRef<Waypoint | null>(null)
 
-  function draw () {
+  const resultEl = useTemplateRef('resultEl')
+
+  async function draw () {
     const picked = pick(candidates.value)
     // コピーを渡すので、同じ地点が続けて選ばれても地図が中心に戻る
     result.value = picked ? { ...picked } : null
+
+    // 縦並びの幅では地図が画面の下にあるので、結果カードを上端に合わせて地図の中心まで見せる
+    if (matchMedia('(max-width: 959.98px)').matches) {
+      await nextTick()
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+      resultEl.value?.scrollIntoView({ behavior: reduced ? 'instant' : 'smooth' })
+    }
   }
 
   const card = computed(() => {
@@ -60,7 +69,7 @@
           抽選開始
         </v-btn>
 
-        <div aria-live="polite">
+        <div ref="resultEl" aria-live="polite">
           <v-card v-if="card" data-test="result" variant="outlined">
             <v-card-title class="text-wrap">{{ card.name }}</v-card-title>
 
