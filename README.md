@@ -9,11 +9,25 @@
 
 ## 技術構成
 
-Vue 3 / Vuetify 3 / TypeScript / SCSS / Vite / Leaflet / Vitest
+Vue 3 / Vuetify 4 / TypeScript / SCSS / Vite / Leaflet / Vitest
 
 ## 開発
 
-（雛形を作成したあとに追記）
+Node.js 26 で動作を確認しています。
+
+```bash
+npm install
+```
+
+| コマンド | 内容 |
+|---|---|
+| `npm run dev` | 開発サーバを起動する（http://localhost:3000） |
+| `npm run build` | 型チェックして `dist/` にビルドする |
+| `npm run preview` | ビルド結果を確認する |
+| `npm run type-check` | 型チェックだけを実行する |
+| `npm run lint` | ESLint を実行する（自動修正は `npm run lint:fix`） |
+
+Vuetify の SASS 変数は `src/styles/settings.scss` で上書きします。
 
 ## ドキュメント
 
