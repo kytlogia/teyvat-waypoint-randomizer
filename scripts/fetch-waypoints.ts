@@ -21,7 +21,7 @@ export interface RawMap {
   info: {
     info: {
       name: string
-      detail_v2: { map_version: string, origin: [number, number], min_zoom: number, max_zoom: number }
+      detail_v2: { map_version: string, origin: [number, number], total_size: [number, number], min_zoom: number, max_zoom: number }
     }
   }
   points: {
@@ -90,6 +90,7 @@ export function normalize (rawMaps: Record<number, RawMap>, warn: (message: stri
       name,
       version: detail.map_version,
       origin: detail.origin,
+      totalSize: detail.total_size,
       minZoom: detail.min_zoom,
       maxZoom: detail.max_zoom,
       floors,
