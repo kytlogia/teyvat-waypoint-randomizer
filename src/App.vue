@@ -94,6 +94,12 @@
             </v-card-actions>
           </v-card>
         </div>
+
+        <footer class="mt-auto text-body-small text-medium-emphasis">
+          <p>非公式の二次創作ツールです。HoYoverse / COGNOSPHERE とは関係ありません。</p>
+          <p>地図とアイコンの出典: HoYoLAB テイワットマップ</p>
+          <p lang="en">© All rights reserved by COGNOSPHERE. Other properties belong to their respective owners.</p>
+        </footer>
       </div>
 
       <TeyvatMap class="map" :waypoint="result" />

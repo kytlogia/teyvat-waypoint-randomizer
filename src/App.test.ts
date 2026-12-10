@@ -33,6 +33,14 @@ test('タイトルを表示し、抽選するまで結果は無い', () => {
   expect(app.find('[data-test="result"]').exists()).toBe(false)
 })
 
+test('非公式であること・出典・著作権表示を出す', () => {
+  const footer = mountApp().get('footer').text()
+
+  expect(footer).toContain('非公式')
+  expect(footer).toContain('HoYoLAB')
+  expect(footer).toContain('© All rights reserved by COGNOSPHERE.')
+})
+
 test('設定を変えて抽選すると、条件に合う地点だけが出る', async () => {
   const app = mountApp()
   await selectOnly(app, '璃月')
