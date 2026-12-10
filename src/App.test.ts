@@ -1,11 +1,15 @@
-import { enableAutoUnmount, mount } from '@vue/test-utils'
-import { afterEach, beforeEach, expect, test } from 'vitest'
+import { enableAutoUnmount, flushPromises, mount } from '@vue/test-utils'
+import { afterEach, beforeEach, expect, test, vi } from 'vitest'
 import { allWaypoints } from '@/data'
 import { REGIONS } from '@/regions'
 import App from './App.vue'
 import TeyvatMap from './components/TeyvatMap.vue'
 
 enableAutoUnmount(afterEach)
+afterEach(() => {
+  vi.restoreAllMocks()
+  vi.unstubAllGlobals()
+})
 beforeEach(() => localStorage.clear())
 
 // 地図の描画は TeyvatMap.test.ts で確かめるので、渡る地点だけを見る
@@ -80,4 +84,23 @@ test('特殊地点は名前と説明を出し、公式マップへのリンク�
   expect(names).toContain(card(app).get('.v-card-title').text())
   expect(card(app).text()).toContain('マップ上に表示できない地点です')
   expect(card(app).find('a').exists()).toBe(false)
+})
+
+test.each([
+  { narrow: true, reduced: false, expected: [[{ behavior: 'smooth' }]] },
+  { narrow: true, reduced: true, expected: [[{ behavior: 'instant' }]] },
+  { narrow: false, reduced: false, expected: [] },
+])('抽選後は狭い幅のときだけ結果へスクロールする（狭い: $narrow、動きを減らす: $reduced）', async ({ narrow, reduced, expected }) => {
+  vi.stubGlobal('matchMedia', (query: string) => ({
+    matches: query.includes('reduced-motion') ? reduced : narrow,
+    addEventListener: () => {},
+    removeEventListener: () => {},
+  }))
+  const scroll = vi.spyOn(Element.prototype, 'scrollIntoView').mockImplementation(() => {})
+  const app = mountApp()
+
+  await drawButton(app).trigger('click')
+  await flushPromises()
+
+  expect(scroll.mock.calls).toEqual(expected)
 })
