@@ -6,6 +6,8 @@ import { defineConfig } from 'vitest/config'
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  // GitHub Pages ではリポジトリ名の下で配信する
+  base: '/teyvat-waypoint-randomizer/',
   plugins: [
     Vue({
       template: { transformAssetUrls },
