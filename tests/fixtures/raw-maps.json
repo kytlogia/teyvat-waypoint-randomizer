@@ -1,0 +1,317 @@
+{
+  "2": {
+    "info": {
+      "info": {
+        "id": 2,
+        "name": "テイワットマップ",
+        "detail_v2": {
+          "total_size": [
+            36864,
+            32768
+          ],
+          "padding": [
+            7625,
+            6881
+          ],
+          "origin": [
+            24207,
+            16411
+          ],
+          "map_version": "bd70cde160dbd523926208d9fa8961a1",
+          "min_zoom": -4,
+          "max_zoom": 0,
+          "original_map_size": [
+            21613,
+            19006
+          ]
+        }
+      }
+    },
+    "points": {
+      "point_list": [
+        {
+          "id": 107298,
+          "label_id": 3,
+          "x_pos": -3692.2386837090635,
+          "y_pos": -7297.86758685876,
+          "author_name": "Mark2000",
+          "ctime": "2026-11-13 10:10:31",
+          "display_state": 1,
+          "area_id": 16,
+          "ext_attrs": "{}",
+          "ext_attrs_map": {},
+          "z_level": 0,
+          "icon_sign": 0,
+          "point_group": null
+        },
+        {
+          "id": 106221,
+          "label_id": 518,
+          "x_pos": -5123.7498979112825,
+          "y_pos": -7293.7527482894675,
+          "author_name": "欢儿ML",
+          "ctime": "2026-11-06 10:06:19",
+          "display_state": 1,
+          "area_id": 16,
+          "ext_attrs": "{}",
+          "ext_attrs_map": {},
+          "z_level": 0,
+          "icon_sign": 1,
+          "point_group": {
+            "group_id": 235,
+            "floor_id": 349
+          }
+        }
+      ]
+    },
+    "groups": {
+      "list": [
+        {
+          "id": 235,
+          "map_id": 2,
+          "name": "",
+          "g_floor_name": "",
+          "default_floor_index": 0,
+          "underground_entrance_x_pos": -5212.49,
+          "underground_entrance_y_pos": -7618.75,
+          "floors": [
+            {
+              "id": 349,
+              "floor_name": "ノヴォキッチェヴ",
+              "overlay": {
+                "url": "https://act-upload.hoyoverse.com/map_manage/20261105/9f54ae193444f867d15cee3ef83afbf2_3178456274059034397.png",
+                "l_x": -5903,
+                "l_y": -8186,
+                "r_x": -4423,
+                "r_y": -6798,
+                "width": 1480,
+                "height": 1388
+              },
+              "point_ids": [
+                106636,
+                106637,
+                106425
+              ],
+              "entrance_ids": [
+                106335
+              ],
+              "floor_name_short": "",
+              "game_layer_ids": [],
+              "vertical_space": 0
+            }
+          ],
+          "provider": "",
+          "weight": 1,
+          "g_floor_group_id": 0
+        }
+      ]
+    },
+    "labels": {
+      "tree": [
+        {
+          "id": 1,
+          "name": "ワープポイント",
+          "icon": "",
+          "parent_id": 0,
+          "depth": 1,
+          "children": [
+            {
+              "id": 2,
+              "name": "七天神像",
+              "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/c59585d1fabc9c22ad3fcf94e1622aa8_357413506633071859.png",
+              "parent_id": 1,
+              "depth": 2,
+              "children": []
+            },
+            {
+              "id": 3,
+              "name": "ワープポイント",
+              "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/7d650757c10b70cb42189f7fca0c9778_7547860493386240880.png",
+              "parent_id": 1,
+              "depth": 2,
+              "children": []
+            },
+            {
+              "id": 518,
+              "name": "スネージナヤ「集いの場」",
+              "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260715/b66cc814ca8ad14429821888a4494d32_1961356929106993092.png",
+              "parent_id": 1,
+              "depth": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "貴重なアイテム",
+          "icon": "",
+          "parent_id": 0,
+          "depth": 1,
+          "children": [
+            {
+              "id": 5,
+              "name": "風神の瞳",
+              "icon": "https://act.hoyoverse.com/map_manage/20221111/ae38e52b6e4af57a84a6cbce325973e2_7240507367130463540.png",
+              "parent_id": 4,
+              "depth": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "36": {
+    "info": {
+      "info": {
+        "id": 36,
+        "name": "古の聖山",
+        "detail_v2": {
+          "total_size": [
+            4096,
+            4096
+          ],
+          "padding": [
+            0,
+            0
+          ],
+          "origin": [
+            2200,
+            1823
+          ],
+          "map_version": "bb19ccbed47e8d9dca730050219d0b90",
+          "min_zoom": -4,
+          "max_zoom": 0,
+          "original_map_size": [
+            4095,
+            4095
+          ]
+        }
+      }
+    },
+    "points": {
+      "point_list": [
+        {
+          "id": 84110,
+          "label_id": 3,
+          "x_pos": -194.25,
+          "y_pos": -514,
+          "author_name": "Account Deleted",
+          "ctime": "2025-06-09 11:02:30",
+          "display_state": 1,
+          "area_id": 12,
+          "ext_attrs": "{}",
+          "ext_attrs_map": {},
+          "z_level": 0,
+          "icon_sign": 0,
+          "point_group": null
+        },
+        {
+          "id": 84121,
+          "label_id": 3,
+          "x_pos": 281,
+          "y_pos": -194.5,
+          "author_name": "Account Deleted",
+          "ctime": "2025-03-26 17:48:37",
+          "display_state": 1,
+          "area_id": 12,
+          "ext_attrs": "{}",
+          "ext_attrs_map": {},
+          "z_level": 0,
+          "icon_sign": 1,
+          "point_group": {
+            "group_id": 164,
+            "floor_id": 223
+          }
+        }
+      ]
+    },
+    "groups": {
+      "list": [
+        {
+          "id": 164,
+          "map_id": 36,
+          "name": "",
+          "g_floor_name": "古の聖山",
+          "default_floor_index": 0,
+          "underground_entrance_x_pos": 84.02,
+          "underground_entrance_y_pos": -159,
+          "floors": [
+            {
+              "id": 223,
+              "floor_name": "聖山の心",
+              "overlay": {
+                "url": "https://act-upload.hoyoverse.com/map_manage/20260629/34d6db202e93a384aaac0774d6288854_6103021732247408005.png",
+                "l_x": 96,
+                "l_y": -590,
+                "r_x": 982,
+                "r_y": 253,
+                "width": 886,
+                "height": 843
+              },
+              "point_ids": [
+                84497,
+                84169,
+                84065
+              ],
+              "entrance_ids": [
+                84121,
+                84460
+              ],
+              "floor_name_short": "B3",
+              "game_layer_ids": [],
+              "vertical_space": 0
+            }
+          ],
+          "provider": "",
+          "weight": 1,
+          "g_floor_group_id": 0
+        }
+      ]
+    },
+    "labels": {
+      "tree": [
+        {
+          "id": 1,
+          "name": "ワープポイント",
+          "icon": "",
+          "parent_id": 0,
+          "depth": 1,
+          "children": [
+            {
+              "id": 2,
+              "name": "七天神像",
+              "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/c59585d1fabc9c22ad3fcf94e1622aa8_357413506633071859.png",
+              "parent_id": 1,
+              "depth": 2,
+              "children": []
+            },
+            {
+              "id": 3,
+              "name": "ワープポイント",
+              "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/7d650757c10b70cb42189f7fca0c9778_7547860493386240880.png",
+              "parent_id": 1,
+              "depth": 2,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "貴重なアイテム",
+          "icon": "",
+          "parent_id": 0,
+          "depth": 1,
+          "children": [
+            {
+              "id": 5,
+              "name": "風神の瞳",
+              "icon": "https://act.hoyoverse.com/map_manage/20221111/ae38e52b6e4af57a84a6cbce325973e2_7240507367130463540.png",
+              "parent_id": 4,
+              "depth": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

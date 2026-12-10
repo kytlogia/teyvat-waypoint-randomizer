@@ -12,7 +12,8 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "fetch": "node scripts/fetch-waypoints.ts"
   },
   "dependencies": {
     "@fontsource/roboto": "^5.3.1",

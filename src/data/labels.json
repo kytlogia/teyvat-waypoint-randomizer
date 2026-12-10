@@ -1,0 +1,112 @@
+[
+  {
+    "id": 2,
+    "name": "七天神像",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/c59585d1fabc9c22ad3fcf94e1622aa8_357413506633071859.png"
+  },
+  {
+    "id": 3,
+    "name": "ワープポイント",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/7d650757c10b70cb42189f7fca0c9778_7547860493386240880.png"
+  },
+  {
+    "id": 154,
+    "name": "秘境",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/3a8e4a03a49bae0a6cbab041c69fa282_5293688420901461881.png"
+  },
+  {
+    "id": 192,
+    "name": "「特別招集計画」執行官",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260715/bb6b48a4636228e836995740bfc773b1_138319309918598142.png"
+  },
+  {
+    "id": 319,
+    "name": "南十字・死兆星",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/4a0f9e1667273d98ebe66fdfb99b331d_4041655545632778907.png"
+  },
+  {
+    "id": 338,
+    "name": "群玉閣",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240726/5f447e0aa6631d19cddaa725ac504871_8968142801522331020.png"
+  },
+  {
+    "id": 340,
+    "name": "御使いの彫像",
+    "icon": "https://upload-static.hoyoverse.com/map_manage/20220401/2388063657283ce95b543dadc54ca23d_3607198266411979813.png"
+  },
+  {
+    "id": 517,
+    "name": "パレ・メルモニア",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20241017/fab55fb8ec3cca5cc6341d7cc4cf0377_4822961574418951602.png"
+  },
+  {
+    "id": 518,
+    "name": "スネージナヤ「集いの場」",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260715/b66cc814ca8ad14429821888a4494d32_1961356929106993092.png"
+  },
+  {
+    "id": 589,
+    "name": "沈黙の殿",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20240528/b14f7d131198c76be39e50385f7c6c3b_1040818873244456802.png"
+  },
+  {
+    "id": 658,
+    "name": "天蛇の船",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20241122/34a1f0dae64d2cf3da9d4a0e299eafe0_7164719585206860417.png"
+  },
+  {
+    "id": 659,
+    "name": "黒曜石のトーテムポール",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20241122/bf19b26f8ab7d68d46cb3410088ac88b_2431260076850028149.png"
+  },
+  {
+    "id": 661,
+    "name": "錦落の庭",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20250107/fc6441a7b3ff322bd2d1aa89af744aff_3238129564674762553.png"
+  },
+  {
+    "id": 685,
+    "name": "カノティラと啓示の書",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20250421/434886db91cc8ae7cb5f203e26355fb9_6564090287739206640.png"
+  },
+  {
+    "id": 686,
+    "name": "水仙十字結社",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20250425/434886db91cc8ae7cb5f203e26355fb9_8807361944943701473.png"
+  },
+  {
+    "id": 693,
+    "name": "ナド・クライ「集いの場」",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260715/999b164dfe2839f138df178fb5327423_4211484202869230753.png"
+  },
+  {
+    "id": 761,
+    "name": "メロピデ要塞",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20250908/b46f02fac298898fddb44a5f9852ea58_1420051285049065026.png"
+  },
+  {
+    "id": 790,
+    "name": "メモリーコア",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260309/b3064cd8fb67848222d8db10406cc199_1500099385836242654.png"
+  },
+  {
+    "id": 821,
+    "name": "高速移送ステーション",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260602/8c9123c2d9f6f72527325f0564890161_7126515557255377979.png"
+  },
+  {
+    "id": 822,
+    "name": "星海生物捕捉ステーション",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260602/ff32dd4ac0045be44c9eff42290c9282_7993926288901368598.png"
+  },
+  {
+    "id": 830,
+    "name": "スネージナヤパレス",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20261009/2446e7e7eca735a183ecee5b1207d969_1208059173427126120.png"
+  },
+  {
+    "id": 831,
+    "name": "隠れ家",
+    "icon": "https://act-webstatic.hoyoverse.com/map_manage/20260707/589ba4b65bf2c554863a8b012ea5f180_3004371925445343510.png"
+  }
+]
