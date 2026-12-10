@@ -151,6 +151,13 @@ describe('TeyvatMap', () => {
     expect(fake.map.setView).toHaveBeenLastCalledWith(toLatLng(maps[7]!, 10, 20), 0)
   })
 
+  it.each([[34, -4], [37, -2], [40, -3]])('map %i は minZoom %i より先の縮尺のタイルを要求しない', (mapId, minZoom) => {
+    mount(TeyvatMap, { props: { waypoint: { ...ground, mapId } } })
+
+    expect(L.tileLayer.mock.lastCall![1]).toMatchObject({ minZoom, minNativeZoom: minZoom, maxNativeZoom: -1 })
+    expect(fake.map.setMinZoom).toHaveBeenLastCalledWith(minZoom)
+  })
+
   it('アンマウントで地図を破棄する', () => {
     mount(TeyvatMap, { props: { waypoint: null } }).unmount()
 

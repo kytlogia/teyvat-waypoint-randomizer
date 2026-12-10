@@ -3175,6 +3175,102 @@
     "maxZoom": 0,
     "floors": {}
   },
+  "34": {
+    "name": "往日の海",
+    "version": "9af6a4747bab91f96c598f8e8a9b7ce5",
+    "origin": [
+      2144,
+      2140
+    ],
+    "totalSize": [
+      4096,
+      4096
+    ],
+    "minZoom": -4,
+    "maxZoom": 0,
+    "floors": {
+      "157": {
+        "name": "旧ポルタス・アンティクス・上層",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/a6e33c4af9876580c60730106b85885b_3317804070569065697.png",
+          "l_x": -738.25,
+          "l_y": -395.25,
+          "r_x": -490.25,
+          "r_y": -149.25
+        }
+      },
+      "158": {
+        "name": "カピトリウム・諧律院",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/c2ca2910f57db3d635d2fff7061954c8_1933758682727407140.png",
+          "l_x": -38.25,
+          "l_y": 64.5,
+          "r_x": 162.75,
+          "r_y": 270.5
+        }
+      },
+      "159": {
+        "name": "カピトリウム・かつての宮殿",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/0b30b535ca2580cda193c7aaa14193b7_9117092618165827302.png",
+          "l_x": 300.5,
+          "l_y": -115.5,
+          "r_x": 572.5,
+          "r_y": 117.5
+        }
+      },
+      "160": {
+        "name": "黄金の宮殿・上層",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/60154dc7d3f2398e9e2207b637ef9616_4461953744875671083.png",
+          "l_x": 354,
+          "l_y": -138.5,
+          "r_x": 514,
+          "r_y": 18.5
+        }
+      },
+      "161": {
+        "name": "黄金の宮殿・下層",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/47efcf32be76b3437744dff9f2d5be8e_2308455714964092289.png",
+          "l_x": 383,
+          "l_y": -192,
+          "r_x": 472,
+          "r_y": -46
+        }
+      },
+      "166": {
+        "name": "旧ポルタス・アンティクス・下層",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/addaccdb54bf4291fc96544218a67bb0_6624264283882568959.png",
+          "l_x": -649,
+          "l_y": -357.75,
+          "r_x": -430,
+          "r_y": -202.75
+        }
+      },
+      "167": {
+        "name": "海柱の路",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/3c246447cd3199810a28dad52c1e8c60_2011562551282750081.png",
+          "l_x": -991,
+          "l_y": -46,
+          "r_x": -668,
+          "r_y": 176
+        }
+      },
+      "168": {
+        "name": "パレス・カエサレウム",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20250130/718f9b9a5cbe5f1acc2ca3597031dedf_1613322369758561883.png",
+          "l_x": -809,
+          "l_y": -121,
+          "r_x": -506,
+          "r_y": 303
+        }
+      }
+    }
+  },
   "36": {
     "name": "古の聖山",
     "version": "bb19ccbed47e8d9dca730050219d0b90",
@@ -3217,6 +3313,368 @@
           "l_y": -590,
           "r_x": 982,
           "r_y": 253
+        }
+      }
+    }
+  },
+  "37": {
+    "name": "空の神殿",
+    "version": "03b79379a7f32cee23e5fed9e6a41e38",
+    "origin": [
+      1515,
+      1416
+    ],
+    "totalSize": [
+      3072,
+      3072
+    ],
+    "minZoom": -2,
+    "maxZoom": 0,
+    "floors": {
+      "279": {
+        "name": "大方広の間・図書館一階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/799542ff1f43b48bec26df7fd457995f_6750215786015494242.png",
+          "l_x": -842,
+          "l_y": 289,
+          "r_x": -633,
+          "r_y": 380
+        }
+      },
+      "280": {
+        "name": "大方広の間・図書館二階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/6bd2f692991b9c6e67e9c3cd27e49799_8020620698677558378.png",
+          "l_x": -976,
+          "l_y": 161,
+          "r_x": -651,
+          "r_y": 492
+        }
+      },
+      "281": {
+        "name": "大方広の間・図書館三階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/b7650071dcb53ea0fe29e10a4c2cea2c_8350772514136831409.png",
+          "l_x": -846,
+          "l_y": 329,
+          "r_x": -742,
+          "r_y": 370
+        }
+      },
+      "282": {
+        "name": "大方広の間・図書館四階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/36c969c36b51c1a96278e821475b775d_8681131041212737326.png",
+          "l_x": -861,
+          "l_y": 293,
+          "r_x": -732.22,
+          "r_y": 394.52
+        }
+      },
+      "283": {
+        "name": "砂上の楼閣・蜃気楼",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260429/8ed7bf9bd239b6c41e04a7cbfb19c891_5039264057252585628.png",
+          "l_x": -92,
+          "l_y": -720,
+          "r_x": 108.44999999999999,
+          "r_y": -469.20000000000005
+        }
+      },
+      "284": {
+        "name": "空の神殿・前堂",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/98125833608fd257cc4e190e7c06ac1d_4662234562263514189.png",
+          "l_x": -96,
+          "l_y": 316,
+          "r_x": 362,
+          "r_y": 858
+        }
+      },
+      "285": {
+        "name": "空の神殿・後堂",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/980cd5f5d70f4d013eb094892de60be7_5827430664816133105.png",
+          "l_x": 122,
+          "l_y": 349,
+          "r_x": 285,
+          "r_y": 492
+        }
+      },
+      "286": {
+        "name": "無想の間",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260409/76a87f4ecdf18d6d20e9156a401e4038_6643758720681960572.png",
+          "l_x": -448.54999999999995,
+          "l_y": -416.05,
+          "r_x": 328.54999999999995,
+          "r_y": 266.05
+        }
+      },
+      "288": {
+        "name": "正覚の間",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/5b189c8e31db8a6e657f5c183b9c6eb8_1955504841967321046.png",
+          "l_x": -31,
+          "l_y": -29,
+          "r_x": 31,
+          "r_y": 31
+        }
+      },
+      "289": {
+        "name": "メモリーコア",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/cc9941dd8e8ac07fd00a5ba20ad1ddce_336296081723171968.png",
+          "l_x": -36.300000000000004,
+          "l_y": -35.75,
+          "r_x": 37.800000000000004,
+          "r_y": 49.75
+        }
+      },
+      "290": {
+        "name": "非有非無の檻・偏観",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260409/99b4b84dbb48cd36ccdad69c0b1ef78e_5579981176129788918.png",
+          "l_x": -90.05,
+          "l_y": -77,
+          "r_x": 3.049999999999997,
+          "r_y": 18
+        }
+      },
+      "291": {
+        "name": "非有非無の檻",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260409/1550a03e7258bdd6c5f8f7596e5951e9_3626408777231481064.png",
+          "l_x": -44,
+          "l_y": -44,
+          "r_x": 49.099999999999994,
+          "r_y": 49.099999999999994
+        }
+      },
+      "292": {
+        "name": "無覆の間・一階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260629/a5f325112abba99ab66859264fcabf64_8440388071827668081.png",
+          "l_x": -234.62,
+          "l_y": -249.885,
+          "r_x": -48.379999999999995,
+          "r_y": -113.11499999999998
+        }
+      },
+      "293": {
+        "name": "無覆の間・二階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260629/753b827de7e124f74adebdbbbe97d735_826030706892524346.png",
+          "l_x": -212.15,
+          "l_y": -266.42,
+          "r_x": -27.849999999999994,
+          "r_y": -99.58000000000001
+        }
+      },
+      "294": {
+        "name": "無覆の間・三階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260629/3b2033c042a119fe86e6ff1952417143_5324151961976309738.png",
+          "l_x": -192.5,
+          "l_y": -245.5,
+          "r_x": -130.5,
+          "r_y": -183.5
+        }
+      },
+      "295": {
+        "name": "無明の間・一階",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260413/0d6c65aed197204d8ba6920ece9dcde3_625381194264957621.png",
+          "l_x": -225.54500000000002,
+          "l_y": -76.75999999999999,
+          "r_x": -173.705,
+          "r_y": -41.24
+        }
+      }
+    }
+  },
+  "40": {
+    "name": "霜月",
+    "version": "ddd32df1233f47e4f6dd5bbf7294112f",
+    "origin": [
+      2617,
+      4155
+    ],
+    "totalSize": [
+      10240,
+      8192
+    ],
+    "minZoom": -3,
+    "maxZoom": 0,
+    "floors": {
+      "299": {
+        "name": "月心の深穴",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/462b75eaef630e0f6151dd8379f9643d_4253770223893432216.png",
+          "l_x": -668,
+          "l_y": -582,
+          "r_x": 709.1400000000003,
+          "r_y": 535.4000000000001
+        }
+      },
+      "300": {
+        "name": "暗面基地・輸送ポート",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/6de60bc4b907f1a6efdf275d72adaa5a_3249016336726368754.png",
+          "l_x": -39,
+          "l_y": -141,
+          "r_x": 255.51999999999998,
+          "r_y": 126.13999999999999
+        }
+      },
+      "301": {
+        "name": "星海生物捕捉ステーション",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260720/b88eb433ca9cc816b853ccef3e4d6f9e_5028291993135172902.png",
+          "l_x": 4332,
+          "l_y": -738,
+          "r_x": 5328.04,
+          "r_y": 224.74
+        }
+      },
+      "302": {
+        "name": "黒色物質の「檻」生成施設",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260720/af17e15acc6cd8fc4c241d6c4ce0cbb5_2429016255809620665.png",
+          "l_x": 3803,
+          "l_y": -875,
+          "r_x": 4203.34,
+          "r_y": -535.34
+        }
+      },
+      "303": {
+        "name": "水の浮島",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260713/a90d30334199950476a965e55cbdb65e_8625387867491624824.png",
+          "l_x": 4708,
+          "l_y": 2,
+          "r_x": 4887.08,
+          "r_y": 167.76
+        }
+      },
+      "304": {
+        "name": "ウージエン生態圏・地下の洞穴",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260715/dacbefd3a6deceef91aeade290810a06_4701153579769453863.png",
+          "l_x": 4640.375,
+          "l_y": -204.375,
+          "r_x": 4960.625,
+          "r_y": 100.875
+        }
+      },
+      "305": {
+        "name": "カラグの警備地",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260720/80504549c9bba9970102ea2c24d34122_9016376867646793580.png",
+          "l_x": 4609.37,
+          "l_y": -379.57,
+          "r_x": 4960.13,
+          "r_y": -38.43000000000001
+        }
+      },
+      "306": {
+        "name": "地下エネルギーステーション",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/b6540021157239e5d361d26a1a667749_2541693439881844418.png",
+          "l_x": 5355.57,
+          "l_y": 330.40999999999997,
+          "r_x": 5661.929999999999,
+          "r_y": 631.59
+        }
+      },
+      "307": {
+        "name": "古月の嵐研究所・上層",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260709/0b252fe55ce015dc14d25ae728d1cc3b_8582343929645334156.png",
+          "l_x": 4093.1800000000003,
+          "l_y": -8.780000000000001,
+          "r_x": 4341.820000000001,
+          "r_y": 190.28
+        }
+      },
+      "308": {
+        "name": "古月の嵐研究所・下層",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260709/8c410201a1157f8dee84924ab37f0011_1059193102440861576.png",
+          "l_x": 4095,
+          "l_y": -21,
+          "r_x": 4302.2,
+          "r_y": 150.68
+        }
+      },
+      "309": {
+        "name": "ウージエン生態圏・動力機関室",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/284e75ca50606dc7156b1e8593b33dc4_1091916197409874258.png",
+          "l_x": 4742.26,
+          "l_y": -273.15999999999997,
+          "r_x": 5002.74,
+          "r_y": 17.659999999999968
+        }
+      },
+      "310": {
+        "name": "ウージエン生態圏・動力中枢部",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/093175d5f3d7b41cf7d0385c1e28466d_4215569552378934980.png",
+          "l_x": 4786,
+          "l_y": -284,
+          "r_x": 4953.98,
+          "r_y": -115.28
+        }
+      },
+      "311": {
+        "name": "ウージエン生態圏・動力中枢部",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/d187698804ea0d4bccb1b09177b66d12_2830816201340335701.png",
+          "l_x": 4748,
+          "l_y": -258,
+          "r_x": 4998.12,
+          "r_y": -22.680000000000035
+        }
+      },
+      "312": {
+        "name": "天の舟",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/81ecf1e480c4cd2051639e30be3d84a5_8628560896042399735.png",
+          "l_x": 4765,
+          "l_y": -194,
+          "r_x": 4965.54,
+          "r_y": -3.080000000000041
+        }
+      },
+      "313": {
+        "name": "マーゴの温室・入口",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260728/375abd647638deb280adb4b9a0a31262_3617277238192644332.png",
+          "l_x": 4913.8,
+          "l_y": -19.370000000000005,
+          "r_x": 5124.7,
+          "r_y": 184.87
+        }
+      },
+      "314": {
+        "name": "マーゴの温室・培養エリア",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260728/f91076b23ef07d927e1984a09f113f8a_594428653484125325.png",
+          "l_x": 4867.91,
+          "l_y": -90.46000000000001,
+          "r_x": 5187.59,
+          "r_y": 174.46
+        }
+      },
+      "315": {
+        "name": "ヌールの石柱群",
+        "overlay": {
+          "url": "https://act-upload.hoyoverse.com/map_manage/20260707/0a77e001a7f044c0a1e55be99a223afe_6935803586686229316.png",
+          "l_x": 6124.76,
+          "l_y": -231.505,
+          "r_x": 6329.74,
+          "r_y": -47.245000000000005
         }
       }
     }

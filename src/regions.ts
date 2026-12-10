@@ -10,6 +10,9 @@ export const REGIONS = [
   { id: 'enkanomiya', name: '淵下宮', areaId: 5 },
   { id: 'chasm', name: '層岩巨淵・地下鉱区', areaId: 6 },
   { id: 'sacred-mountain', name: '古の聖山', areaId: 12 },
+  { id: 'sea-of-bygone-eras', name: '往日の海', areaId: 9 },
+  { id: 'temple-of-space', name: '空の神殿', areaId: 14 },
+  { id: 'frostmoon', name: '霜月', areaId: 15 },
   { id: 'special', name: '特殊（マップ外）', areaId: null },
 ] as const
 

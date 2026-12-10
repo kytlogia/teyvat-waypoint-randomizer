@@ -6,7 +6,7 @@ import { setTimeout as sleep } from 'node:timers/promises'
 import { regionOfArea } from '../src/regions.ts'
 
 const BASE = 'https://sg-public-api-static.hoyolab.com/common/map_user/ys_obc'
-const MAP_IDS = [2, 7, 9, 36]
+const MAP_IDS = [2, 7, 9, 34, 36, 37, 40]
 const ROOT_LABEL_ID = 1
 const INTERVAL_MS = 1000
 
