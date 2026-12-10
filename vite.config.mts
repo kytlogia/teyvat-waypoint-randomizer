@@ -1,8 +1,8 @@
 import { fileURLToPath, URL } from 'node:url'
 import Vue from '@vitejs/plugin-vue'
 import Fonts from 'unplugin-fonts/vite'
-import { defineConfig } from 'vite'
 import Vuetify, { transformAssetUrls } from 'vite-plugin-vuetify'
+import { defineConfig } from 'vitest/config'
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -46,5 +46,17 @@ export default defineConfig({
   },
   server: {
     port: 3000,
+  },
+  test: {
+    environment: 'happy-dom',
+    setupFiles: ['src/test/setup.ts'],
+    // キャッシュから読むと vite-plugin-vuetify の仮想モジュールを解決できず、2回目以降が失敗する
+    fsModuleCache: false,
+    // Vuetify は .css を import するので、Node ではなく Vite に処理させる
+    server: {
+      deps: {
+        inline: ['vuetify'],
+      },
+    },
   },
 })

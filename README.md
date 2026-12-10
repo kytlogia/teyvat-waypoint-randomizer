@@ -26,6 +26,8 @@ npm install
 | `npm run preview` | ビルド結果を確認する |
 | `npm run type-check` | 型チェックだけを実行する |
 | `npm run lint` | ESLint を実行する（自動修正は `npm run lint:fix`） |
+| `npm test` | テストを1回実行する |
+| `npm run test:watch` | ファイルの変更を監視してテストを実行する |
 
 Vuetify の SASS 変数は `src/styles/settings.scss` で上書きします。
 
