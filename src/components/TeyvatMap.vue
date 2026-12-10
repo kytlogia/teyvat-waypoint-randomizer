@@ -72,6 +72,8 @@
     if (iconUrl) {
       L.marker(pos, {
         icon: L.icon({ iconUrl, iconSize: [ICON_SIZE, ICON_SIZE] }),
+        // 既定の 'Marker' だと、アイコンが読めないときにその文字が出る
+        alt: '',
         interactive: false,
         keyboard: false,
       }).addTo(selection)

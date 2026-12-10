@@ -53,6 +53,17 @@ describe('SettingsPanel', () => {
     expect(selectedNames(wrapper)).toHaveLength(0)
   })
 
+  it('チップの選択状態をスクリーンリーダーに伝える', async () => {
+    const wrapper = mountPanel({ regions: new Set(['mondstadt']), includeLayers: true })
+
+    expect(wrapper.get('[role="group"]').attributes('aria-label')).toBe('抽選する地域')
+    expect(chips(wrapper).every(c => c.attributes('role') === 'checkbox')).toBe(true)
+    expect(chips(wrapper).slice(0, 2).map(c => c.attributes('aria-checked'))).toEqual(['true', 'false'])
+
+    await chips(wrapper)[1]!.trigger('click')
+    expect(chips(wrapper)[1]!.attributes('aria-checked')).toBe('true')
+  })
+
   it('階層マップのスイッチを切り替える', async () => {
     const wrapper = mountPanel({ regions: new Set(['liyue']), includeLayers: true })
     const input = wrapper.get<HTMLInputElement>('input[type="checkbox"]')

@@ -91,6 +91,7 @@ describe('TeyvatMap', () => {
     const [marker] = selected('marker')
     const [circle] = selected('circle')
     expect(marker!.args[0]).toEqual(pos)
+    expect(marker!.args[1]).toMatchObject({ alt: '' })
     expect(L.icon).toHaveBeenCalledWith(expect.objectContaining({ iconUrl: labels.get(3)!.icon }))
     expect(circle!.args[0]).toEqual(pos)
     expect(circle!.args[1]).toMatchObject({ color: 'red', fill: false })
